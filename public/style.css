@@ -68,8 +68,10 @@ b{font:20px Arial}
 .now-item strong{display:block;font:500 18px Georgia,"Noto Serif CJK SC",serif;margin:8px 0 10px}
 .now-item p{margin:0;font-size:13.5px;line-height:1.85;color:#bdd3d2}
 
-footer{justify-content:space-between;height:96px;border-top:1px solid #ffffff14;font-size:13px;color:#9fb8bd}
+footer{justify-content:space-between;gap:16px 24px;min-height:96px;padding-block:20px;border-top:1px solid #ffffff14;font-size:13px;color:#9fb8bd}
 .footer-info{display:flex;flex-direction:column;gap:9px;min-width:0}
+.icp-link{color:inherit;text-decoration:none;font-size:12px;letter-spacing:.03em;white-space:nowrap;transition:color .2s}
+.icp-link:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
 .visit-stats{display:flex;flex-wrap:wrap;gap:16px;font-size:12px}
 .visit-stats strong{font:inherit;font-variant-numeric:tabular-nums;color:var(--accent)}
 i{border-inline:2px solid var(--accent);width:7px;height:11px}
@@ -214,7 +216,7 @@ body::after{
 
 .block::before{font-size:clamp(46px,9vw,150px);white-space:nowrap}
 footer{padding-left:64px}
-@media(max-width:760px){footer{padding-left:0;padding-bottom:64px;height:auto;min-height:96px}}
+@media(max-width:760px){footer{flex-wrap:wrap;padding-left:0;padding-bottom:72px;height:auto;min-height:96px}.icp-link{order:3;width:100%;text-align:center}}
 
 .close-btn{width:36px;height:36px;padding:0;justify-content:center;border-radius:50%}
 .greenhouse .more{margin:14px 0 0;font-size:13px}

@@ -1,6 +1,6 @@
 {
-  "source_commit": "c923cf37115035f484111bc9465966f2bc26e434",
-  "source_path": "public garden subset",
+  "source_commit": "0b29af1",
+  "source_path": "public garden subset + explore/",
   "shared_version": "v1.0.0",
   "shared_files": {
     "mark.svg": "5ec091d1ee1077f6cec3dbae2ebef9befb30ce50ed9075c7ed57c92269822a76",
@@ -12,11 +12,17 @@
     "greenhouse private content",
     "winter/",
     "tree/",
-    "demos/",
-    "design branch drafts"
+    "demos/"
   ],
-  "external_until_p2": [
-    "festival/",
-    "interaction/"
+  "linked_sites": [
+    "/pelican/",
+    "/festival/",
+    "/interaction/",
+    "/explore/",
+    "/notes/",
+    "/lab/",
+    "/methods/",
+    "/tools/",
+    "/suanwai/"
   ]
 }

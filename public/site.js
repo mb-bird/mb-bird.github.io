@@ -95,7 +95,7 @@ let remembered=false
 try{remembered=localStorage.getItem(KEY)==='1'}catch{}
 if(remembered) setSecret(true)
 else $('#secret-asmi').classList.add('glint')
-if(location.hash==='#greenhouse') location.replace('https://zasmia.com/#greenhouse')
+if(location.hash==='#greenhouse' && location.hostname!=='zasmia.com') location.replace('https://zasmia.com/#greenhouse')
 
 /* ---------- EXP 01：调花面板 ---------- */
 const studio=$('#studio')
@@ -300,8 +300,14 @@ function buildItems(q){
     {t:'回到封面',k:'GO',run:()=>scrollTo({top:0,behavior:'smooth'})},
     {t:'逛逛小实验',k:'GO',run:go('experiments')},
     {t:'鹈鹕骑自行车 · 模型画廊',k:'PAGE',run:()=>{location.href='/pelican/'}},
-    {t:'节日时光 · 3D 圣诞、跨年烟花、春节',k:'PAGE',run:()=>{location.href='https://zasmia.com/festival/'}},
-    {t:'感知实验室 · 手势、体感、魔法、星系与海洋',k:'PAGE',run:()=>{location.href='https://zasmia.com/interaction/'}},
+    {t:'节日时光 · 3D 圣诞、跨年烟花、春节',k:'PAGE',run:()=>{location.href='/festival/'}},
+    {t:'感知实验室 · 手势、体感、魔法、星系与海洋',k:'PAGE',run:()=>{location.href='/interaction/'}},
+    {t:'内容花园 · 探索全部板块',k:'PAGE',run:()=>{location.href='/explore/'}},
+    {t:'工程手记 · 技术笔记与复现',k:'PAGE',run:()=>{location.href='/notes/'}},
+    {t:'实验室 · 交互机制与实验目录',k:'PAGE',run:()=>{location.href='/lab/'}},
+    {t:'方法库 · 工程手册与检查清单',k:'PAGE',run:()=>{location.href='/methods/'}},
+    {t:'小工具 · 浏览器本地实用工具箱',k:'PAGE',run:()=>{location.href='/tools/'}},
+    {t:'算外 · 独立内容刊物',k:'PAGE',run:()=>{location.href='/suanwai/'}},
     {t:'素描与透镜',k:'GO',run:go('lens')},
     {t:'读随笔',k:'GO',run:go('notes')},
     {t:'此刻',k:'GO',run:go('now')},
